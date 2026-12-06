@@ -1,4 +1,4 @@
-Requisitos
+# Requisitos
 
 Python 3
 
@@ -6,7 +6,7 @@ SQLite (incluído na biblioteca padrão do Python)
 
 Não é necessário instalar bibliotecas externas.
 
-Arquivos
+# Arquivos
 
 verificacao.py: implementação do filtro e execução das consultas.
 
@@ -18,7 +18,7 @@ consultas.txt: identificadores utilizados nos testes.
 
 gerar_dados.py: geração dos arquivos de teste.
 
-Como executar
+# Como executar
 
 Entre na pasta:
 
