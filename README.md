@@ -22,12 +22,12 @@
 
 Entre na pasta:
 
-  cd ATPBHash
+  - cd ATPBHash
 
 Para gerar novos arquivos de teste:
 
-  python gerar_dados.py
+  - python gerar_dados.py
 
 Execute o programa informando a quantidade esperada de registros e a taxa desejada de falsos positivos:
 
-  python verificacao.py 2000000(quantidade) 0.05(taxa)
+ - python verificacao.py 2000000(quantidade) 0.05(taxa)
